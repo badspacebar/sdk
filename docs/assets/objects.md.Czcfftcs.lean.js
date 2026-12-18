@@ -1,0 +1,1 @@
+import{_ as i,o as s,c as a,a6 as l}from"./chunks/framework.D0LxoZ_2.js";const k=JSON.parse('{"title":"Objects","description":"","frontmatter":{},"headers":[],"relativePath":"objects.md","filePath":"objects.md"}'),t={name:"objects.md"};function o(n,e,d,h,r,p){return s(),a("div",null,[...e[0]||(e[0]=[l("",745)])])}const b=i(t,[["render",o]]);export{k as __pageData,b as default};
